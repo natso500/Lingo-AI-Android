@@ -17,6 +17,8 @@ A text-only AI subtitle companion for YouTube, Coursera and Udemy on Android. Tr
 - Local translation cache and progress recovery; no audio dubbing.
 - Glass-inspired interface, with blur on supported devices.
 
+[Official website](https://natso500.github.io/Lingo-AI-Android/) · [Download APK](https://github.com/natso500/Lingo-AI-Android/releases/latest/download/Lingo-AI.apk)
+
 ## App screenshots
 
 | Home | Settings | About |
@@ -29,7 +31,7 @@ A text-only AI subtitle companion for YouTube, Coursera and Udemy on Android. Tr
 
 ## Installation and build
 
-Open the **Actions** tab, select **Build Android debug APK**, and download the `Lingo-AI-debug` artifact from a successful run. Extract `app-debug.apk` and install it on Android 8 or newer. Debug APKs are for testing; signatures may differ between builds.
+Download the published experimental APK from the link above. For development builds, open the **Actions** tab, select **Build Android debug APK**, and download the `Lingo-AI-debug` artifact from a successful run. Extract `app-debug.apk` and install it on Android 8 or newer. Debug APKs are for testing; signatures may differ between builds.
 
 For local development use JDK 17, Gradle 8.9 and Android SDK 35:
 
