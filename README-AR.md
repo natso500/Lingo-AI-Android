@@ -83,3 +83,15 @@
 - ضبابية خلف الحوارات على Android 12+ عند دعم النظام لها، مع خلفية بديلة مقروءة.
 - تصحيح versionCode وversionName وإكمال الدوال المساعدة للواجهة.
 - نجحت 13 اختبار JavaScript و10 اختبارات TranslationProfile. بناء Android واختبار العرض الفعلي لم يُنفذا محليًا.
+
+
+## صور من التطبيق
+
+| الرئيسية | الإعدادات | لمحة عن التطبيق |
+|---|---|---|
+| ![الشاشة الرئيسية](docs/screenshots/home.webp) | ![شاشة الإعدادات](docs/screenshots/settings.webp) | ![لمحة عن التطبيق](docs/screenshots/about.webp) |
+
+| تخصيص الترجمة | المشاهدة والترجمة |
+|---|---|
+| ![تخصيص الترجمة](docs/screenshots/translation-customization.webp) | ![المشاهدة والترجمة](docs/screenshots/watch-youtube.webp) |
+
